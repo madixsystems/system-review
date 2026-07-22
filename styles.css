@@ -1031,3 +1031,81 @@ footer .brand-image img { width: 116px; }
   .credibility-stats article:hover,
   .deliverable-grid article:hover { transform: none; }
 }
+
+/* Custom systems offer cards */
+
+.plan .plan-cta {
+  width: 100%;
+  min-height: 52px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-align: center;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.plan .plan-cta:hover {
+  background: #2a2a2f;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(16, 16, 18, 0.14);
+}
+
+.plan.featured .plan-cta {
+  color: var(--ink);
+  background: white;
+  border-color: white;
+}
+
+.plan.featured .plan-cta:hover {
+  color: white;
+  background: #a56d79;
+  border-color: #a56d79;
+}
+
+.audit-credit {
+  max-width: 900px;
+  margin: 42px auto 22px;
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  align-items: center;
+  gap: 34px;
+  color: white;
+  background: linear-gradient(
+    125deg,
+    #0b0c10,
+    #2b1d23 72%,
+    #111216
+  );
+  border: 1px solid #34343b;
+}
+
+.audit-credit strong {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.audit-credit p {
+  margin: 0;
+  color: #bebec5;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 680px) {
+  .audit-credit {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 24px 20px;
+  }
+}
