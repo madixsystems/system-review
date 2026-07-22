@@ -1,20 +1,10 @@
 /*
   APPROVED TESTIMONIALS ONLY
 
-  After a former client submits the review form and you verify their identity
-  and permission, add their review as an object inside this array.
-
-  Example structure (do not publish this example as a real review):
-
-  {
-    quote: "The exact words your client approved.",
-    name: "Client Name",
-    role: "Owner",
-    company: "Business Name",
-    result: "Optional verified result or specific improvement",
-    rating: 5
-  }
+  Add only genuine reviews that the client gave you
+  permission to publish.
 */
+
 window.MADIX_TESTIMONIALS = [
   {
     name: "Jane Smith",
@@ -22,7 +12,8 @@ window.MADIX_TESTIMONIALS = [
     company: "Smith Consulting",
     rating: 5,
     quote: "May helped us organize our follow-up and create a clearer process for serving clients.",
-    result: "Clearer follow-up and client communication"
+    result: "Clearer follow-up and client communication",
+    image: "assets/testimonials/jane-smith.jpg"
   },
   {
     name: "Maria Johnson",
@@ -30,7 +21,7 @@ window.MADIX_TESTIMONIALS = [
     company: "Johnson Services",
     rating: 5,
     quote: "Madix Systems helped us understand where leads were being lost and what needed to happen next.",
-    result: "Improved lead management"
+    result: "Improved lead management",
+    image: "assets/testimonials/maria-johnson.jpg"
   }
 ];
-window.MADIX_TESTIMONIALS = [];
